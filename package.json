@@ -9,6 +9,8 @@
 		"node": ">=20.17.0"
 	},
 	"scripts": {
+		"sync-gwt": "node build/sync-gwt.mjs",
+		"test": "node --test tests/*.test.mjs",
 		"compile": "rimraf ./dist/ && ts-node ./config/esbuild.prod.ts",
 		"lint": "eslint",
 		"fix": "eslint --fix",
@@ -24,6 +26,7 @@
 		"ignore": "^7.0.3",
 		"jszip": "^3.10.1",
 		"lint-staged": "^16.2.3",
+		"pako": "^1.0.11",
 		"rimraf": "^6.0.1",
 		"simple-git-hooks": "^2.13.1",
 		"ts-node": "^10.9.2",

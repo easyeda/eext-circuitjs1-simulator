@@ -1,6 +1,7 @@
 import path from 'node:path';
 import fs from 'fs-extra';
 import ignore from 'ignore';
+import { buildSync } from 'esbuild';
 import JSZip from 'jszip';
 
 import * as extensionConfig from '../extension.json';
@@ -84,6 +85,20 @@ function main() {
 
 	const zip = new JSZip();
 	for (const file of fileList) {
+		if (file === 'iframe/index.html') {
+			const template = fs.readFileSync(file, 'utf8');
+			const marker = '<!-- CIRCUITJS_BRIDGE -->';
+			if (!template.includes(marker)) throw new Error('Missing iframe bridge slot');
+			const bundle = buildSync({
+				entryPoints: ['src/bridge/ui.mjs'],
+				bundle: true,
+				write: false,
+				format: 'iife',
+				charset: 'utf8',
+			}).outputFiles[0].text;
+			zip.file(file, template.replace(marker, () => '<script>\n' + bundle + '\n</script>'));
+			continue;
+		}
 		zip.file(file, fs.createReadStream(path.join(__dirname, '../', file)));
 	}
 

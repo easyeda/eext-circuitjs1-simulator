@@ -20,8 +20,13 @@ Click "Export to LCEDA" in the CircuitJS1 menu bar to automatically place compon
 
 ![alt text](images/gif2.gif)
 
-- Auto compensation wires for component pins
-  - VCC and GND net flags created automatically
+### ✅One-Click Import from EasyEDA
+
+**BETA: Complex simulations are not yet supported.**
+
+Click "Import from LCEDA" in the CircuitJS1 menu bar to automatically import components from the schematic into the CircuitJS1 canvas.
+
+![alt text](images/gif3.gif)
 
 ## References
 

@@ -2,9 +2,10 @@
 	"About...": "About...",
 	"CircuitJS1": "CircuitJS1",
 	"打开CircuitJS1...": "Open CircuitJS1...",
-	"CircuitJS1电路仿真器，让你在EDA中进行简单的电路动态效果仿真，支持一键导出到原理图": "CircuitJS1 circuit simulator, allows simple dynamic circuit simulation in EDA, with one-click export to schematic",
 	"circuit": "circuit",
 	"simulator": "simulator",
 	"simulation": "simulation",
-	"circuitjs1": "circuitjs1"
+	"circuitjs1": "circuitjs1",
+	"CircuitJS1 双向互转": "CircuitJS1 Bridge",
+	"CircuitJS1 仿真电路与嘉立创EDA原理图双向转换": "Convert between CircuitJS1 and EasyEDA schematics"
 }

@@ -1,5 +1,5 @@
 const PLUGIN_TAG = '[CircuitJS1]';
-const IFRAME_ID = 'circuitjs1-sim';
+const IFRAME_ID = 'circuitjs1-bridge-sim';
 
 export function activate(_status?: 'onStartupFinished', _arg?: string): void {}
 
@@ -7,13 +7,15 @@ export function activate(_status?: 'onStartupFinished', _arg?: string): void {}
 export async function openSimulator(): Promise<void> {
 	try {
 		await eda.sys_IFrame.openIFrame('/iframe/index.html', 1200, 800, IFRAME_ID, {
-			title: 'CircuitJS1',
+			title: 'CircuitJS1 双向互转',
 			maximizeButton: true,
 			minimizeButton: true,
+			grayscaleMask: false,
 		});
 	}
 	catch (err) {
 		console.error(PLUGIN_TAG, 'openSimulator error:', err);
+		eda.sys_Dialog.showInformationMessage(String(err), '无法打开 CircuitJS1');
 	}
 }
 

@@ -20,8 +20,14 @@ CircuitJS1菜单栏点击"导出到嘉立创EDA"，即可自动在原理图中�
 
 ![alt text](images/gif2.gif)
 
-- 元件引脚自动补偿导线连接
-  - 电源轨（VCC）和地（GND）自动创建网络标志
+
+### ✅一键从嘉立创EDA中导入
+
+**BETA:此功能暂不支持复杂仿真**
+
+CircuitJS1菜单栏点击"从嘉立创EDA导入"，即可自动将原理图的器件导入CircuitJS1画布
+
+![alt text](images/gif3.gif)
 
 
 ## 参考
